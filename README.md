@@ -16,7 +16,7 @@ A **Vanilla+** Minecraft modpack that enhances your gameplay experience while st
 **Official CurseForge Page:** [JstCrafting on CurseForge](https://www.curseforge.com/minecraft/modpacks/jstcrafting)
 
 ### Manual Installation
-For manual downloads, head to the [**Releases**](https://github.com/yourusername/JstCrafting/releases) tab and download the latest `.zip` file.
+For manual downloads, head to the [**Releases**](https://github.com/jstdave/JstCrafting/releases) tab and download the latest `.zip` file.
 
 ---
 
