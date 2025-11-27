@@ -3,7 +3,7 @@
 A **Vanilla+** Minecraft modpack that enhances your gameplay experience while staying true to the vanilla feel.
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-JstCrafting-orange?style=for-the-badge&logo=curseforge)](https://www.curseforge.com/minecraft/modpacks/jstcrafting)
-[![Version](https://img.shields.io/badge/Latest-v1.4-blue?style=for-the-badge)](https://github.com/yourusername/JstCrafting/releases)
+[![Version](https://img.shields.io/badge/Latest-v1.4-blue?style=for-the-badge)](https://github.com/jstdave/JstCrafting/releases)
 
 ---
 
