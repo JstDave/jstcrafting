@@ -3,7 +3,7 @@
 A **Vanilla+** Minecraft modpack that enhances your gameplay experience while staying true to the vanilla feel.
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-JstCrafting-orange?style=for-the-badge&logo=curseforge)](https://www.curseforge.com/minecraft/modpacks/jstcrafting)
-[![Version](https://img.shields.io/badge/Latest-v1.4-blue?style=for-the-badge)](https://github.com/jstdave/JstCrafting/releases)
+[![Version](https://img.shields.io/badge/Latest-v1.5-blue?style=for-the-badge)](https://github.com/jstdave/JstCrafting/releases)
 
 ---
 
@@ -32,6 +32,23 @@ For manual downloads, head to the [**Releases**](https://github.com/jstdave/JstC
 ---
 
 ## 📋 Changelog
+
+<details>
+<summary><b>Version 1.5</b> (Latest)</summary>
+
+### Added Mods:
+- Armor Hider
+- Armor Statues
+- Smooth GUI
+- Status Effect Bars
+- Immersive UI
+- Plushables
+- Enhanced Tooltips
+
+### Removed Mods:
+- Distant Horizons
+
+</details>
 
 <details>
 <summary><b>Version 1.4</b> (Latest)</summary>
