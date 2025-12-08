@@ -51,7 +51,7 @@ For manual downloads, head to the [**Releases**](https://github.com/jstdave/JstC
 </details>
 
 <details>
-<summary><b>Version 1.4</b> (Latest)</summary>
+<summary><b>Version 1.4</b></summary>
 
 ### Added Mods (Client):
 - Ping Wheel
