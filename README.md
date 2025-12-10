@@ -3,7 +3,7 @@
 A **Vanilla+** Minecraft modpack that enhances your gameplay experience while staying true to the vanilla feel.
 
 [![CurseForge](https://img.shields.io/badge/CurseForge-JstCrafting-orange?style=for-the-badge&logo=curseforge)](https://www.curseforge.com/minecraft/modpacks/jstcrafting)
-[![Version](https://img.shields.io/badge/Latest-v1.5-blue?style=for-the-badge)](https://github.com/jstdave/JstCrafting/releases)
+[![Version](https://img.shields.io/badge/Latest-v1.6.5-blue?style=for-the-badge)](https://github.com/jstdave/JstCrafting/releases)
 
 ---
 
@@ -34,7 +34,28 @@ For manual downloads, head to the [**Releases**](https://github.com/jstdave/JstC
 ## 📋 Changelog
 
 <details>
-<summary><b>Version 1.5</b> (Latest)</summary>
+<summary><b>Version 1.6.5</b> (Latest)</summary>
+
+### Added Mods:
+  - Emotecraft
+  - Piggyback
+  - Fancy Toasts (Better Achievement Animation)
+  - Fancy Door Animation
+  - Fancy Entity Renderer
+  
+### Added Mods (Server)
+  - Preperation End (Enable End with command)
+  - Image2Map (Custom Images on Maps)
+  
+### HOTFIX - Enabled "PlayerArmorStands" Mod, was disabled somehow
+### HOTFIX - Updated Mods that needed an update
+
+If you have more ideas, please tell the admins or tell us in our discord!
+
+</details>
+
+<details>
+<summary><b>Version 1.5</b></summary>
 
 ### Added Mods:
 - Armor Hider
